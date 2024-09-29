@@ -37,7 +37,7 @@ Create your own class and derive from ``Form`` to execute it with the ``Applicat
 - ``Height``: The absolute height of the form and the application window; Equivalent to ``Size.Y``
 - ``AllowDragDrop``: Allows files to be dropped across the whole form and application window; See event ``DragDrop`` to react to this event
 - ``Icon``: The application icon, normally shown at the top (left) of the application window and in the taskbar
-- ``MenuBar``: The main menu bar, normally shown at the top of the application; Usually contains options like "File", "Edit", and "About"
+- ``MenuBar``: The main menu bar, normally shown at the top of the application; Usually contains options like "File", "Edit", and "About"; See [MenuBar](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/MenuBar)
 - ``Content``: The content of the form to render; Contains an indefinitely nested structure of [Components](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Components) and [Layouts](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Layouts)
 - ``Padding``: The space between the application window border and ``Content``
 - ``DefaultFont``: The default font used throughout the rendering process, if not otherwise specified; See [Fonts](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Fonts) for a more thorough explanation of the font management
