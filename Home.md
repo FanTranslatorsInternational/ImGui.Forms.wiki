@@ -1,4 +1,5 @@
-This wiki describes all the components and frameworks that create ImGui.Forms.
+This wiki describes all the components and frameworks that create ImGui.Forms.<br>
+To quickly create your first application, refer to the [Quickstart](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Quickstart).
 
 # Goal
 The aim of this library is to provide a cross-platform and lightweight GUI-framework, which allows for relative sizing of components, is extensible, and provides the same look and feel in all operating systems.
