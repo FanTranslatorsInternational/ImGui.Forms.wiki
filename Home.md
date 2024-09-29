@@ -1,11 +1,11 @@
 This wiki describes all the components and frameworks that create ImGui.Forms.
 
+# Goal
+The aim of this library is to provide a cross-platform and lightweight GUI-framework, which allows for relative sizing of components, is extensible, and provides the same look and feel in all operating systems.
+
 # Inspiration
 ImGui.Forms was created as a code-design, object-oriented GUI framework, backed by [Veldrid](https://github.com/veldrid/veldrid) and [DearImgui](https://github.com/ocornut/imgui).<br>
 Its components and properties were heavily inspired by the .NET GUI framework WinForms.
-
-# Goal
-The aim of this library is to provide a cross-platform and lightweight GUI-framework, which allows for relative sizing of components, is extensible, and provides the same look and feel in all operating systems.
 
 # Alternatives?
 There are many GUI frameworks for .NET that may provide some of the benefits listed above, but they can't provide all of them.
