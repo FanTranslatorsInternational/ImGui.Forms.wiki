@@ -26,5 +26,5 @@ app.Execute(form);
 
 Voila. You have created and started your first application with ImGui.Forms.
 
-For all the components, how to use them, and additional properties on ``Form`` and ``Application``, see the remaining wiki.<br>
-Have fun coding!
+For all the components and how to use them, refer to [Components](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Components) and [Layouts](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Layouts).<br>
+For a more in-depth look at ``Application`` and ``Form``, refer to [Application](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Application).
