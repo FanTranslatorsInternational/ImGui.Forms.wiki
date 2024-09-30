@@ -65,4 +65,46 @@ class MainForm : Form
 
 # Localization
 
+The framework natively supports localization.<br>
+Every string-based property is a ``LocalizedString``, which represents either a fixed text or a localization ID.<br>
+``LocalizedString``s implicitly convert to ``string``. ``string``s implicitly convert to a ``LocalizedString`` representing a fixed text.
+
+``LocalizedString``s are resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
+If necessary, it can be referenced by calling ``Application.Instance.Localizer``.
+
+There is no default implementation of ``ILocalizer``.<br>
+Therefore you have to provide your own mechanism of representing and loading multiple languages, if you want to support localization.
+
+## Usage
+
+To set a localized text to a component or property, that supports it:
+```
+// "Label.Caption1" => "This is a label."
+
+var label = new Label(LocalizedString.FromId("Label.Caption1"));
+```
+
+To set a localized text with formattable arguments to a component or property, that supports it:
+```
+// "Label.Caption2" => "This is a label with number {0}."
+
+var label = new Label(LocalizedString.FromId("Label.Caption2", () => 2));
+```
+
+To set a fixed text, meaning a text that won't get localized, to a component or property, that supports it:
+```
+var label1 = new Label(LocalizedString.FromText("This is also a label."));
+// - or -
+var label2 = new Label("This is also a label.");
+```
+
+## Properties
+
+- ``IsEmpty``: Determines that the ``LocalizedString`` has no fixed text or localization information set.
+
+## Methods
+
+- ``ToString``: Resolves the localization ID and its optional arguments, returns the fixed text, or returns ``string.Empty`` otherwise; Equivalent to implicit conversion to ``string``
+- ``Equals``: Determines that the representation of a localized or fixed text matches another
+
 # Themes
