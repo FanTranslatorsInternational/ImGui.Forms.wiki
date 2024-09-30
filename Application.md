@@ -68,17 +68,14 @@ class MainForm : Form
 
 # Localization
 
-The framework natively supports localization.<br>
-Every string-based property is a ``LocalizedString``, which represents either a fixed text or a localization ID.<br>
+The framework natively supports localization via ``LocalizedString``s and the ``ILocalizer``.
+
+## LocalizedString
+
+Every text-based property is a ``LocalizedString``, which represents either a fixed text or a localization ID.<br>
 ``LocalizedString``s implicitly convert to ``string``. ``string``s implicitly convert to a ``LocalizedString`` representing a fixed text.
 
-``LocalizedString``s are resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
-If necessary, it can be referenced by calling ``Application.Instance.Localizer``.
-
-There is no default implementation of ``ILocalizer``.<br>
-Therefore you have to provide your own mechanism of representing and loading multiple languages, if you want to support localization.
-
-## Usage
+### Usage
 
 To set a localized text to a component or property, that supports it:
 ```
@@ -101,13 +98,21 @@ var label1 = new Label(LocalizedString.FromText("This is also a label."));
 var label2 = new Label("This is also a label.");
 ```
 
-## Properties
+### Properties
 
 - ``IsEmpty``: Determines that the ``LocalizedString`` has no fixed text or localization information set.
 
-## Methods
+### Methods
 
 - ``ToString``: Resolves the localization ID and its optional arguments, returns the fixed text, or returns ``string.Empty`` otherwise; Equivalent to implicit conversion to ``string``
 - ``Equals``: Determines that the representation of a localized or fixed text matches another
+
+## ILocalizer
+
+``LocalizedString``s are resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
+If necessary, it can be referenced by calling ``Application.Instance.Localizer``.
+
+There is no default implementation of ``ILocalizer``.<br>
+Therefore you have to provide your own mechanism of representing and loading multiple languages, if you want to support localization.
 
 # Themes
