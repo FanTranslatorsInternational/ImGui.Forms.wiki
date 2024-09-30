@@ -26,7 +26,10 @@ Application.Instance.Exit();
 
 # Form
 
-The abstract class ``Form`` is the base for every form the application should render and contains the actual components, layouts, and window information.<br>
+The abstract class ``Form`` is the base for the form the application should render and contains the actual components, layouts, and window information.
+
+By design, there is only ever one form per ``Application``.
+
 Create your own class and derive from ``Form`` to execute it with the ``Application``.
 
 ```
