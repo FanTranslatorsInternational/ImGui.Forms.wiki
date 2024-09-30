@@ -29,6 +29,16 @@ Application.Instance.Exit();
 The abstract class ``Form`` is the base for every form the application should render and contains the actual components, layouts, and window information.<br>
 Create your own class and derive from ``Form`` to execute it with the ``Application``.
 
+```
+class MainForm : Form
+{
+    public MainForm()
+    {
+        // Setup form and properties here
+    }
+}
+```
+
 ## Properties
 
 - ``Title``: The application title, normally shown at the top of the application window
