@@ -143,4 +143,15 @@ var localizer = new MyOwnLocalizer();
 var applciation = new Application(localizer);
 ```
 
+### Properties
+
+- ``CurrentLocale``: Returns the currently selected locale to resolve ``LocalizedString``s with
+
+### Methods
+
+- ``GetLocales``: Returns a list of all loaded locales
+- ``GetLanguageName``: Returns the natural name of a language by locale
+- ``ChangeLocale``: Changes the current language by locale
+- ``Localize``: Returns the localized string by current locale and localization ID
+
 # Themes
