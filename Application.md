@@ -1,4 +1,4 @@
-This page describes the main entry points for the library to set up an application and its properties.
+This page describes the main entry points for the library to set up the application and its properties.
 
 # Application
 
@@ -112,7 +112,35 @@ var label2 = new Label("This is also a label.");
 ``LocalizedString``s are resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
 If necessary, it can be referenced by calling ``Application.Instance.Localizer``.
 
-There is no default implementation of ``ILocalizer``.<br>
-Therefore you have to provide your own mechanism of representing and loading multiple languages, if you want to support localization.
+The base class ``BaseLocalizer`` implements ``ILocalizer`` and only requires a deriving class to set some default properties and the intialization methods.
+
+### Usage
+
+A minimally implemented localizer:
+```
+class MyOwnLocalizer : BaseLocalizer
+{
+    protected override string DefaultLocale => "en";
+    protected override string UndefinedValue => "<undefined>";
+
+    protected override IList<LanguageInfo> InitializeLocalizations()
+    {
+        return new[] {
+            new LanguageInfo("en", "English", new Dictionary<string, string> { ["Caption"] = "Show Text" }),
+            new LanguageInfo("de", "Deutsch", new Dictionary<string, string> { ["Caption"] = "Zeige Text" }),
+            // Continue with more languages
+        }
+    }
+
+    protected override string InitializeLocale() => File.ReadAllText("stored_locale.txt");
+    protected override void SetCurrentLocale(string locale) => File.WriteAllText("stored_locale.txt", locale);
+}
+```
+
+To set a localizer for the application:
+```
+var localizer = new MyOwnLocalizer();
+var applciation = new Application(localizer);
+```
 
 # Themes
