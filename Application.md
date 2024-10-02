@@ -194,6 +194,30 @@ Set a color for a specific theme in Dear ImGui like so:
 Style.SetColor(Theme.Dark, ImGuiCol.Border, Color.AliceBlue);
 ```
 
+### ThemedColor
+
+Components that allow changing at least one of their colors, take a ``ThemedColor``.
+
+A ``ThemedColor`` represents either a color index from Dear ImGui directly, or up to two static colors, one for each mode.
+
+Set a color index for a specific component's color property:
+```
+// Respects theme switching
+label.TextColor = ImGuiCol.Border;
+```
+
+Set a single color for a specific component's color property:
+```
+// A fixed color for all themes
+label.TextColor = Color.AliceBlue;
+```
+
+Set a single color for a specific component's color property:
+```
+// Respects theme switching; First light mode, the dark mode color
+label.TextColor = new ThemedColor(Color.AliceBlue, Color.DeepSkyBlue);
+```
+
 ## Styles
 
 Similar to [colors](Application#Colors), styles affect the look of various aspects of Dear ImGui, like padding and rounding.
