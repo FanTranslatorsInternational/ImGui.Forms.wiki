@@ -155,3 +155,44 @@ var applciation = new Application(localizer);
 - ``Localize``: Returns the localized string by current locale and localization ID
 
 # Themes
+
+Colors, styles, and themes are all managed by ``Style``.<br>
+It offers direct access to the colors and styles of Dear ImGui.
+
+Custom components should try to use those colors and styles to allow for seamless theme switching.
+
+## Light & Dark Mode
+
+With ``Style.Theme`` you get the current theme of the application.<br>
+Currently, only light and dark mode can be selected. They each represent the equally named theme in Dear ImGui.
+
+Change the theme at any point in the application lifetime with ``Style.ChangeTheme(Theme.Dark)`` or ``Style.ChangeTheme(Theme.Light)``.
+
+## Colors
+
+Colors use the ``Color`` struct from ImageSharp.<br>
+They are global default colors and can be changed in local scopes, like specific components, by using ``ImGuiNET.imGui.PushStyleColor`` and ``ImGuiNET.imGui.PopStyleColor``.
+
+Get a color for the current theme in Dear ImGui like so:
+```
+Color color = Style.GetColor(ImGuiCol.Border);
+```
+
+Get a color for a specific theme in Dear ImGui like so:
+```
+Color color = Style.GetColor(Theme.Dark, ImGuiCol.Border);
+```
+
+Set a color for the current theme in Dear ImGui like so:
+```
+Style.SetColor(ImGuiCol.Border, Color.AliceBlue);
+```
+
+Set a color for a specific theme in Dear ImGui like so:
+```
+Style.SetColor(Theme.Dark, ImGuiCol.Border, Color.AliceBlue);
+```
+
+## Styles
+
+Similar to [Colors](Application#Colors)
