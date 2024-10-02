@@ -170,7 +170,8 @@ Change the theme at any point in the application lifetime with ``Style.ChangeThe
 
 ## Colors
 
-Colors use the ``Color`` struct from ImageSharp.<br>
+Colors use the ``Color`` struct from ImageSharp.
+
 They are global default colors and can be changed in local scopes, like specific components, by using ``ImGuiNET.imGui.PushStyleColor`` and ``ImGuiNET.imGui.PopStyleColor``.
 
 Get a color for the current theme in Dear ImGui like so:
@@ -195,4 +196,34 @@ Style.SetColor(Theme.Dark, ImGuiCol.Border, Color.AliceBlue);
 
 ## Styles
 
-Similar to [Colors](Application#Colors)
+Similar to [colors](Application#Colors), styles affect the look of various aspects of Dear ImGui, like padding and rounding.
+
+Styles are of type ``float`` or ``Vector2``, based on Dear ImGui specifications.
+
+Get a style for the current theme in Dear ImGui like so:
+```
+float rounding = Style.GetStyleFloat(ImGuiStyleVar.FrameRounding);
+// - or -
+Vector2 padding = Style.GetStyleVector2(ImGuiStyleVar.FramePadding);
+```
+
+Get a style for a specific theme in Dear ImGui like so:
+```
+float rounding = Style.GetStyleFloat(Theme.Dark, ImGuiStyleVar.FrameRounding);
+// - or -
+Vector2 padding = Style.GetStyleVector2(Theme.Dark, ImGuiStyleVar.FramePadding);
+```
+
+Set a style for the current theme in Dear ImGui like so:
+```
+Style.SetStyle(ImGuiStyleVar.FrameRounding, 2f);
+// - or -
+Style.SetStyle(ImGuiStyleVar.FramePadding, Vector2.Zero);
+```
+
+Set a style for a specific theme in Dear ImGui like so:
+```
+Style.SetStyle(Theme.Dark, ImGuiStyleVar.FrameRounding, 2f);
+// - or -
+Style.SetStyle(Theme.Dark, ImGuiStyleVar.FramePadding, Vector2.Zero);
+```
