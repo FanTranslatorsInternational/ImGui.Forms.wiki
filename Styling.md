@@ -54,7 +54,7 @@ Set a single color for a specific component's color property:
 label.TextColor = Color.AliceBlue;
 ```
 
-Set a single color for a specific component's color property:
+Set a color for every theme for a specific component's color property:
 ```
 // Respects theme switching; First light mode, the dark mode color
 label.TextColor = new ThemedColor(Color.AliceBlue, Color.DeepSkyBlue);
