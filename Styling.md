@@ -1,18 +1,16 @@
-# Styling
-
 Colors, styles, and themes are all managed by ``Style``.<br>
 It offers direct access to the colors and styles of Dear ImGui.
 
 Custom components should try to use those colors and styles to allow for seamless theme switching.
 
-## Light & Dark Mode
+# Light & Dark Mode
 
 With ``Style.Theme`` you get the current theme of the application.<br>
 Currently, only light and dark mode can be selected. They each represent the equally named theme in Dear ImGui.
 
 Change the theme at any point in the application lifetime with ``Style.ChangeTheme(Theme.Dark)`` or ``Style.ChangeTheme(Theme.Light)``.
 
-## Colors
+# Colors
 
 Colors use the ``Color`` struct from ImageSharp.
 
@@ -38,7 +36,7 @@ Set a color for a specific theme in Dear ImGui like so:
 Style.SetColor(Theme.Dark, ImGuiCol.Border, Color.AliceBlue);
 ```
 
-### ThemedColor
+## ThemedColor
 
 Components that allow changing at least one of their colors, take a ``ThemedColor``.
 
@@ -62,7 +60,7 @@ Set a single color for a specific component's color property:
 label.TextColor = new ThemedColor(Color.AliceBlue, Color.DeepSkyBlue);
 ```
 
-## Styles
+# Styles
 
 Similar to [colors](Application#Colors), styles affect the look of various aspects of Dear ImGui, like padding and rounding.
 
