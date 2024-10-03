@@ -67,3 +67,39 @@ FontFactory.Get("NotoJp", 14, latinFallback);
 ```
 
 It is recommended to only combine fallback fonts of the same size.
+
+# TextMeasurer
+
+Provides methods to calculate the width and height of a given text in a given font.
+
+## Usage
+
+To measure the text with the font currently placed on top of the font stack of Dear ImGui:
+```
+Vector2 size = TextMeasurer.MeasureText("Text1");
+```
+
+To measure the text with a given font:
+```
+Vector2 size = TextMeasurer.MeasureText("Text1", FontFactory.Get("FontName1", 14));
+```
+
+To get the width of a text with the font currently placed on top of the font stack of Dear ImGui:
+```
+int height = TextMeasurer.GetCurrentLineWidth("Text1");
+```
+
+To get the width of a text with a given font:
+```
+int height = TextMeasurer.GetCurrentLineWidth("Text1", FontFactory.Get("FontName1", 14));
+```
+
+To get the height of a single line with the font currently placed on top of the font stack of Dear ImGui:
+```
+int height = TextMeasurer.GetCurrentLineHeight();
+```
+
+To get the height of a single line with a given font:
+```
+int height = TextMeasurer.GetCurrentLineHeight(FontFactory.Get("FontName1", 14));
+```
