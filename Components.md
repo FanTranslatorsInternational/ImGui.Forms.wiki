@@ -54,3 +54,31 @@ class Button : Component
 - ``RemoveStyles``: Protected; Virtual; Pops Dear ImGui styles, colors, and fonts for the component; Is called directly after ``UpdateInternal``
 - ``SetTabInactiveCore``: Protected; Virtual; Should invoke ``SetTabInactive`` on child components, if they exist, to propagate ``TabPage`` inactivity
 
+# Size
+
+Represents a relative or absolute width and height for each component.<br>
+The ``Size`` of a component may always be retrieved by ``GetSize``.
+
+Shorthands for common size defintions are:
+- ``Size.Parent``: Represents a size that aligns to 100% of the parent component/form in both dimensions
+- ``Size.Content``: Represents a size that aligns to its content in both dimensions
+- ``Size.WidthAlign``: Represents a size that aligns to 100% of the parent component/form in width, and to its content in height
+- ``Size.HeightAlign``: Represents a size that aligns to 100% of the parent component/form in height, and to its content in width
+
+The width and height of ``Size`` are of type ``SizeValue`` and each represent a relative or absolute value.
+
+Shorthands for common size values are:
+- ``SizeValue.Parent``: Represents a value that aligns to 100% of the parent component/form in the same dimension
+- ``SizeValue.Content``: Represents a value that aligns to its content in the same dimension
+
+Create a relative size value:
+```
+// Relative size values are given in a range from 0f to 1f
+SizeValue.Relative(.3f);
+```
+
+Create an absolute size value:
+```
+// Absolute size values are in unit pixels
+SizeValue.Absolute(200);
+```
