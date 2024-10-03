@@ -56,6 +56,12 @@ var darkImage = ImageResource.FromFile(@"path/dark.png");
 pictureBox.Image = new ThemedImageResource(lightImage, darkImage);
 ```
 
+A ``ThemedImageResource`` is explicitly convertible to ``nint`` for direct usage in Dear ImGui draw calls.<br>
+It assumes the current theme to retrieve the ``nint`` of the image resource.
+
+An ``ImageResource`` is implicitly convertible to ``ThemedImageResource`` for easier assignment to such properties.<br>
+That image resource is set for every theme and therefore doesn't change when switching themes.
+
 ## Properties
 
 - ``Size``: The original size of the image for the current theme
