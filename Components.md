@@ -144,7 +144,8 @@ A checkbox with right-side text.
 # ComboBox
 
 A dropdown with integrated searching and auto-completion.<br>
-Each item holds a text and associated data entry. The data entry is of a generic type per ComboBox.
+Each item holds a text and associated data entry. The data entry is of a generic type per ComboBox.<br>
+A value of type ``T`` can implicitly convert to ``DropDownItem<T>``.
 
 ![combobox_select](https://github.com/user-attachments/assets/c9185e0c-ca70-45d8-badb-bb5628464b1b)
 ![combobox_auto](https://github.com/user-attachments/assets/6d0a5449-d48f-4c9f-b1fd-bd3e841d8397)
@@ -157,8 +158,8 @@ var combobox = new ComboBox<int>
 {
     Items =
     {
-        new ComboBoxItem<int>(1, "Number 1"),
-        new ComboBoxItem<int>(2, "Number 2")
+        new DropDownItem<int>(1, "Number 1"),
+        new DropDownItem<int>(2, "Number 2")
     }
 }
 ```
@@ -170,6 +171,39 @@ var combobox = new ComboBox<int>
 - ``Width``: The width of the ComboBox, unaffected by the text length in the items
 - ``MaxCharacters``: The maximum amount of characters allowed in the input
 - ``MaxShowItems``: The amount of items shown in the dropdown; Dropdown is scrollable, if more items are available
+
+## Events
+
+- ``SelectedItemChanged``: For when an item was selected
+
+# DropDownBox
+
+A simple dropwdown to select an item.<br>
+Each item holds a text and associated data entry. The data entry is of a generic type per DropDownBox.<br>
+A value of type ``T`` can implicitly convert to ``DropDownItem<T>``.
+
+![dropdown_select](https://github.com/user-attachments/assets/a9ef2139-9fdd-4e43-a9dd-1edf5b089734)
+![dropdown_normal](https://github.com/user-attachments/assets/904227b3-4fb3-47fa-b3b1-b5b1bf104a84)
+
+## Example
+
+Setup a ComboBox with 2 items:
+```
+var dropdownbox = new DropDownBox<int>
+{
+    Items =
+    {
+        new DropDownItem<int>(1, "Number 1"),
+        new DropDownItem<int>(2, "Number 2")
+    }
+}
+```
+
+## Properties
+
+- ``Items``: The items to show and select from
+- ``SelectedItem``: The currently selected item, or ``null``; Does not invoke the ``SelectedItemChanged`` event
+- ``Width``: The width of the DropDownBox, unaffected by the text length in the items
 
 ## Events
 
