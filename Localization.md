@@ -1,11 +1,11 @@
 The framework natively supports localization via ``LocalizedString``s and the ``ILocalizer``.
 
-## LocalizedString
+# LocalizedString
 
 Every text-based property is a ``LocalizedString``, which represents either a fixed text or a localization ID.<br>
 ``LocalizedString``s implicitly convert to ``string``. ``string``s implicitly convert to a ``LocalizedString`` representing a fixed text.
 
-### Usage
+## Usage
 
 To set a localized text to a component or property, that supports it:
 ```
@@ -28,23 +28,23 @@ var label1 = new Label(LocalizedString.FromText("This is also a label."));
 var label2 = new Label("This is also a label.");
 ```
 
-### Properties
+## Properties
 
 - ``IsEmpty``: Determines that the ``LocalizedString`` has no fixed text or localization information set.
 
-### Methods
+## Methods
 
 - ``ToString``: Resolves the localization ID and its optional arguments, returns the fixed text, or returns ``string.Empty`` otherwise; Equivalent to implicit conversion to ``string``
 - ``Equals``: Determines that the representation of a localized or fixed text matches another
 
-## ILocalizer
+# ILocalizer
 
 ``LocalizedString``s are resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
 If necessary, it can be referenced by calling ``Application.Instance.Localizer``.
 
 The base class ``BaseLocalizer`` implements ``ILocalizer`` and only requires a deriving class to set some default properties and the intialization methods.
 
-### Usage
+## Usage
 
 A minimally implemented localizer:
 ```
@@ -73,11 +73,11 @@ var localizer = new MyOwnLocalizer();
 var applciation = new Application(localizer);
 ```
 
-### Properties
+## Properties
 
 - ``CurrentLocale``: Returns the currently selected locale to resolve ``LocalizedString``s with
 
-### Methods
+## Methods
 
 - ``GetLocales``: Returns a list of all loaded locales
 - ``GetLanguageName``: Returns the natural name of a language by locale
