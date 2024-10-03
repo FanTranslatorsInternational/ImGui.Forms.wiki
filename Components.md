@@ -42,7 +42,7 @@ class Button : Component
 - ``GetSize``: Gets the size definition of the component; For the final dimensions, invoke ``GetWidth`` and ``GetHeight``
 - ``GetWidth``: Gets the final, absolute width of the component; Needs a parent width for calculation of relative size values
 - ``GetHeight``: Gets the final, absolute height of the component; Needs a parent height for calculation of relative size values
-- ``SetTabInactive``: Used by custom components to propagate ``TabPage`` inactivity
+- ``SetTabInactive``: Invoked by custom components in child components to propagate ``TabPage`` inactivity
 
 - ``UpdateInternal``: Protected; Renders the component on every frame; Receives the absolute position and size of the component
 - ``IsHoveredCore``: Protected; If the mouse hovers the component
@@ -52,4 +52,5 @@ class Button : Component
 - ``IsKeyUp``: Protected; If a given key is released
 - ``ApplyStyles``: Protected; Virtual; Pushes Dear ImGui styles, colors, and fonts for the component; Is called directly before ``UpdateInternal``
 - ``RemoveStyles``: Protected; Virtual; Pops Dear ImGui styles, colors, and fonts for the component; Is called directly after ``UpdateInternal``
+- ``SetTabInactiveCore``: Protected; Virtual; Should invoke ``SetTabInactive`` on child components, if they exist, to propagate ``TabPage`` inactivity
 
