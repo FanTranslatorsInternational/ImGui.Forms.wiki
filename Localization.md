@@ -1,9 +1,9 @@
-The framework natively supports localization via ``LocalizedString``s and the ``ILocalizer``.
+The framework natively supports localization via ``LocalizedString`` and the ``ILocalizer``.
 
 # LocalizedString
 
 Every text-based property is a ``LocalizedString``, which represents either a fixed text or a localization ID.<br>
-``LocalizedString``s implicitly convert to ``string``. ``string``s implicitly convert to a ``LocalizedString`` representing a fixed text.
+``LocalizedString`` implicitly converts to ``string``. ``string``s implicitly convert to a ``LocalizedString`` representing a fixed text.
 
 ## Usage
 
@@ -39,7 +39,7 @@ var label2 = new Label("This is also a label.");
 
 # ILocalizer
 
-``LocalizedString``s are resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
+``LocalizedString`` is resolved by an ``ILocalizer``, which has to be passed to the constructor of ``Application``.<br>
 If necessary, it can be referenced by calling ``Application.Instance.Localizer``.
 
 The base class ``BaseLocalizer`` implements ``ILocalizer`` and only requires a deriving class to set some default properties and the intialization methods.
@@ -75,7 +75,7 @@ var applciation = new Application(localizer);
 
 ## Properties
 
-- ``CurrentLocale``: Returns the currently selected locale to resolve ``LocalizedString``s with
+- ``CurrentLocale``: Returns the currently selected locale to resolve ``LocalizedString`` with
 
 ## Methods
 
