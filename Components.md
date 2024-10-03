@@ -82,3 +82,95 @@ Create an absolute size value:
 // Absolute size values are in unit pixels
 SizeValue.Absolute(200);
 ```
+
+# ArrowButton
+
+A button with an arrow symbol on it.
+
+![arrow_none](https://github.com/user-attachments/assets/e43a4bf5-b1b5-449f-a0b3-9cb535f6e260)
+![arrow_down](https://github.com/user-attachments/assets/34c139f2-b046-4153-89d8-8f078f7384b0)
+![arrow_up](https://github.com/user-attachments/assets/18c9b215-39ff-4435-af70-3777d6c774e5)
+![arrow_left](https://github.com/user-attachments/assets/4c2dbc6f-3644-4319-9f2c-e0fd47c89966)
+![arrow_right](https://github.com/user-attachments/assets/835ff9c3-0922-443d-b3ae-d68ede053fee)
+
+## Properties
+
+- ``KeyAction``: The ``KeyCommand`` to invoke the ``Clicked`` event
+- ``Direction``: The direction of the arrow or none
+
+## Events
+
+- ``Clicked``: For when the button was clicked
+
+# Button
+
+A button with text on it.
+
+![button_padding](https://github.com/user-attachments/assets/3aad9bec-6156-4857-a894-5961658d7d09)
+![button](https://github.com/user-attachments/assets/059e8ca5-f97c-4b7e-af20-3d439737ed5d)
+![buttion_width](https://github.com/user-attachments/assets/2075c2e6-9734-4d5e-bd2f-819c8219bee1)
+
+## Properties
+
+- ``Text``: The localizable text on the button
+- ``Tooltip``: The localizable tooltip text, when the mouse hovers over the button
+- ``Font``: The font for the localizable text and tooltip
+- ``KeyAction``: The ``KeyCommand`` to invoke the ``Clicked`` event
+- ``Padding``: The padding between the button border and text
+- ``Width``: The width of the button, unaffected by the text length
+
+## Events
+
+- ``Clicked``: For when the button was clicked
+
+# CheckBox
+
+A checkbox with right-side text.
+
+![checkbox_false](https://github.com/user-attachments/assets/ef5d6cd3-39d4-46d8-ab63-36130e8dd72f)
+![checkbox_true](https://github.com/user-attachments/assets/fccfddcf-2ce8-4f82-92ff-295613101d9e)
+
+## Properties
+
+- ``Text``: The localizable text on the checkbox
+- ``Tooltip``: The localizable tooltip text, when the mouse hovers over the checkbox
+- ``Font``: The font for the localizable text and tooltip
+- ``Checked``: If the checkbox is checked; Invokes the `CheckChanged`` event
+
+## Events
+
+- ``CheckChanged``: For when the checkbox was changed
+
+# ComboBox
+
+A dropdown with integrated searching and auto-completion.<br>
+Each item holds a text and associated data entry. The data entry is of a generic type per ComboBox.
+
+![combobox_select](https://github.com/user-attachments/assets/c9185e0c-ca70-45d8-badb-bb5628464b1b)
+![combobox_auto](https://github.com/user-attachments/assets/6d0a5449-d48f-4c9f-b1fd-bd3e841d8397)
+
+## Example
+
+Setup a ComboBox with 2 items:
+```
+var combobox = new ComboBox<int>
+{
+    Items =
+    {
+        new ComboBoxItem<int>(1, "Number 1"),
+        new ComboBoxItem<int>(2, "Number 2")
+    }
+}
+```
+
+## Properties
+
+- ``Items``: The items to show and select from
+- ``SelectedItem``: The currently selected item, or ``null``; Does not invoke the ``SelectedItemChanged`` event
+- ``Width``: The width of the ComboBox, unaffected by the text length in the items
+- ``MaxCharacters``: The maximum amount of characters allowed in the input
+- ``MaxShowItems``: The amount of items shown in the dropdown; Dropdown is scrollable, if more items are available
+
+## Events
+
+- ``SelectedItemChanged``: For when an item was selected
