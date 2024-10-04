@@ -352,3 +352,9 @@ A container with multiple tabs to select from.
 # TabPage
 
 A single tab in a [TabControl](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Controls#tabcontrol).
+
+## Properties
+
+- ``Title``: A localizable text, shown on the tab area
+- ``Content``: The ``Component`` to show in the tab
+- ``HasChanges``: Shows a mark, if the content of the tab has changes to be persisted; Has to be manually set
