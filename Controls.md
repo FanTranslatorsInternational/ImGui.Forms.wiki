@@ -358,3 +358,24 @@ A single tab in a [TabControl](https://github.com/FanTranslatorsInternational/Im
 - ``Title``: A localizable text, shown on the tab area
 - ``Content``: The ``Component`` to show in the tab
 - ``HasChanges``: Shows a mark, if the content of the tab has changes to be persisted; Has to be manually set
+
+# TextBox
+
+A textbox with a single line.
+
+## Properties
+
+- ``Text``: The non-localizable text, input by the user, or preset by code; Invokes the ``TextChanged`` event
+- ``Width``: The width of the textbox, unaffected by the text length
+- ``Padding``: The padding between the textbox border and text
+- ``Font``: The font for the non-localizable text and placeholder
+- ``IsMasked``: Masks the text for obscurity, like passwords
+- ``IsReadOnly``: If the multiline textbox can be written into by the user
+- ``AllowedCharacters``: Restricts the input to certain characters; Is based on Dear ImGui's native restriction flags for decimal and hexadecimal characters
+- ``MaxCharacters``: The maximum amount of characters allowed in the input
+- ``Placeholder``: A localizable text shown, when ``Text`` is empty
+
+## Events
+
+- ``TextChanged``: For when the text was changed
+- ``FocusLost``: For when the textbox lost focus, eg on pressing enter
