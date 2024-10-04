@@ -277,3 +277,23 @@ A textbox with multiple lines.
 ## Events
 
 - ``TextChanged``: For when the text was changed
+
+# Panel
+
+A container to control the size of components that may not directly support changing their size otherwise.
+
+## Properties
+
+- ``Content``: The ``Component`` to render
+- ``Size``: The size of the ``Content`` component
+
+# PictureBox
+
+Shows a themed image.
+
+![picturebox](https://github.com/user-attachments/assets/7790687e-40c9-4f41-bf05-1342830bae8f)
+
+## Properties
+
+- ``Size``: The size of the component
+- ``Image``: The themed image to show
