@@ -379,3 +379,19 @@ A textbox with a single line.
 
 - ``TextChanged``: For when the text was changed
 - ``FocusLost``: For when the textbox lost focus, eg on pressing enter
+
+# ZoomablePictureBox
+
+Shows a themed image and allows scaling and translation.
+
+Hold right-click to move the image with your mouse through the component area defined by ``Size``.<br>
+Scroll one the mouse wheel to zoom in or out of the image.
+
+## Properties
+
+- ``Image``: The image shown in the picture box
+- ``Size``: The size of the picture box
+
+## Events
+
+- ``MouseScrolled``: For when the component registers mouse scrolling; Before the image was zoomed in or out
