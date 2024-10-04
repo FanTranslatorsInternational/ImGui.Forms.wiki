@@ -335,7 +335,7 @@ A container with multiple tabs to select from.
 
 ## Properties
 
-- ``Pages``: A list of ``TabPage`` for the tabs to select from; Add and remove via methods ``AddPage`` and ``RemovePage`` respectively
+- ``Pages``: A list of [TabPages](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Controls#tabpage) for the tabs to select from; Add and remove via methods ``AddPage`` and ``RemovePage`` respectively
 - ``SelectedPage``: The currently selected ``TabPage``; Does not invoke ``SelectedPageChanged`` event
 
 ## Events
@@ -351,4 +351,4 @@ A container with multiple tabs to select from.
 
 # TabPage
 
-A single tab in a ``TabControl``.
+A single tab in a [TabControl](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Controls#tabcontrol).
