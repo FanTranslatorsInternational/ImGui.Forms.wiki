@@ -363,6 +363,11 @@ A single tab in a [TabControl](https://github.com/FanTranslatorsInternational/Im
 
 A textbox with a single line.
 
+![textbox_empty](https://github.com/user-attachments/assets/0f10b50f-8764-4e5f-9b0f-346d54166059)
+![textbox_fill](https://github.com/user-attachments/assets/c1744e22-46af-4212-80c1-9e1e621fd973)
+![textbox_masked](https://github.com/user-attachments/assets/91dd2510-d0f4-4c74-bfe8-e115f70addd5)
+![textbox_placeholder](https://github.com/user-attachments/assets/c5973c0b-518a-482c-b708-3757ae77f890)
+
 ## Properties
 
 - ``Text``: The non-localizable text, input by the user, or preset by code; Invokes the ``TextChanged`` event
@@ -383,6 +388,10 @@ A textbox with a single line.
 # ZoomablePictureBox
 
 Shows a themed image and allows scaling and translation.
+
+![zoomable_moved](https://github.com/user-attachments/assets/5370d2b9-3502-4e74-889b-6f81fdc89a44)
+![zoomable_zoomed](https://github.com/user-attachments/assets/f9af8e5b-b7f5-4d98-a248-f8cabd1b01c0)
+![zoomable_both](https://github.com/user-attachments/assets/a699e32f-dda8-4daa-b7e2-5a68fb6336d2)
 
 Hold right-click to move the image with your mouse through the component area defined by ``Size``.<br>
 Scroll one the mouse wheel to zoom in or out of the image.
