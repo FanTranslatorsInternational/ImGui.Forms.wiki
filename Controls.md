@@ -220,7 +220,7 @@ An expandable component with a header.
 
 - ``Caption``: The localizable text on the header
 - ``Size``: The size of the expander
-- ``Content``: The ``Component`` to shot or hide
+- ``Content``: The ``Component`` to show or hide
 - ``Expanded``: If the component is expanded; Does not invoke the ``ExpandedChanged`` event
 
 ## Events
@@ -245,3 +245,35 @@ A button with an image.
 ## Events
 
 - ``Clicked``: For when the button was clicked
+
+# Label
+
+A simple text label.
+
+![label](https://github.com/user-attachments/assets/6b3af7e5-e961-45bb-b810-d3a9d9808c98)
+
+## Properties
+
+- ``Text``: The localizable text on the label
+- ``Font``: The font for the localizable text
+- ``LineDistance``: The amount of pixels between each line in the localizable text
+- ``TextColor``: The color of the localizable text
+- ``Width``: The width of the label, unaffected by the text length
+
+# MultiLineTextBox
+
+A textbox with multiple lines.
+
+![multitextbox_empty](https://github.com/user-attachments/assets/dfba26f1-bd03-41f0-b19f-c20f703ad2c4)
+![multitextbox_fill](https://github.com/user-attachments/assets/d6348ebf-81c9-4416-9bac-561242f8d640)
+
+## Properties
+
+- ``Size``: The size of the multiline textbox
+- ``Text``: The non-localizable text, input by the user, or preset by code; Invokes the ``TextChanged`` event
+- ``IsReadOnly``: If the multiline textbox can be written into by the user
+- ``MaxCharacters``: The maximum amount of characters allowed in the input
+
+## Events
+
+- ``TextChanged``: For when the text was changed
