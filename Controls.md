@@ -226,3 +226,22 @@ An expandable component with a header.
 ## Events
 
 - ``ExpandedChanged``: For when the component changes the expansion state
+
+# ImageButton
+
+A button with an image.
+
+![imagebutton_empty](https://github.com/user-attachments/assets/d49cfdaf-2720-42b2-bf06-9ef0018715ef)
+![imagebutton_fill](https://github.com/user-attachments/assets/4d31978f-cc69-41d6-a111-b51688ca4384)
+
+## Properties
+
+- ``Tooltip``: The localizable tooltip text, when the mouse hovers over the button
+- ``KeyAction``: The ``KeyCommand`` to invoke the ``Clicked`` event
+- ``Image``: The image shown on the button
+- ``ImageSize``: The size of the image on the button; Effectively chganges the size of the button along ``Padding``
+- ``Padding``: The padding between the border of the button and the image
+
+## Events
+
+- ``Clicked``: For when the button was clicked
