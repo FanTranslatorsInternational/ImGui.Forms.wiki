@@ -325,3 +325,30 @@ A simple splitter line to set between components for visual categorization.
 
 - ``Alignment``: The alignment of the splitter; Vertical or horizontal
 - ``Length``: The length of the splitter in the alignment direction
+
+# TabControl
+
+A container with multiple tabs to select from.
+
+![tabcontrol_tab1](https://github.com/user-attachments/assets/b1776775-c1f3-4fb3-93d1-026d8b3b1cea)
+![tabcontrol_tab2](https://github.com/user-attachments/assets/71a82f6a-fc05-4738-a35b-23a1dd877dad)
+
+## Properties
+
+- ``Pages``: A list of ``TabPage`` for the tabs to select from; Add and remove via methods ``AddPage`` and ``RemovePage`` respectively
+- ``SelectedPage``: The currently selected ``TabPage``; Does not invoke ``SelectedPageChanged`` event
+
+## Events
+
+- ``SelectedPageChanged``: For when the selected ``TabPage`` was changed
+- ``PageRemoving``: For when a ``TabPage`` is attempted to be removed; Can cancel the removal
+- ``PageRemoved``: For when a ``TabPage`` was removed
+
+## Methods
+
+- ``AddPage``: Adds a ``TabPage`` to ``Pages``
+- ``RemovePage``: Removes a ``TabPage`` from ``Pages``
+
+# TabPage
+
+A single tab in a ``TabControl``.
