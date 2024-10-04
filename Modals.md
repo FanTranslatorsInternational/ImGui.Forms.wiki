@@ -19,7 +19,7 @@ class CustomModal : Modal
         Caption = "Title";
 
         Content = new Label("Content");
-        Size = new Vector2(200, 80);
+        Size = new Size(SizeValue.Relative(.2f), SizeValue.Relative(.1f));
 
         Result = DialogResult.Cancel;
     }
