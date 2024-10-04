@@ -208,3 +208,21 @@ var dropdownbox = new DropDownBox<int>
 ## Events
 
 - ``SelectedItemChanged``: For when an item was selected
+
+# Expander
+
+An expandable component with a header.
+
+![expander_true](https://github.com/user-attachments/assets/a593c861-b022-4a97-8f41-fc1b6c4a3373)
+![expander_false](https://github.com/user-attachments/assets/a3bacddf-edb6-41fb-8007-361276db6557)
+
+## Properties
+
+- ``Caption``: The localizable text on the header
+- ``Size``: The size of the expander
+- ``Content``: The ``Component`` to shot or hide
+- ``Expanded``: If the component is expanded; Does not invoke the ``ExpandedChanged`` event
+
+## Events
+
+- ``ExpandedChanged``: For when the component changes the expansion state
