@@ -297,3 +297,31 @@ Shows a themed image.
 
 - ``Size``: The size of the component
 - ``Image``: The themed image to show
+
+# ProgressBar
+
+Shows a fillable bar for progress reporting.
+
+![progressbar](https://github.com/user-attachments/assets/e0c5a4b5-e18f-4cf0-a688-04df87c60bf0)
+
+## Properties
+
+- ``Text``: The localizable text on the progress bar
+- ``Font``: The font for the localizable text
+- ``Size``: The size of the component
+- ``ProgressColor``: The color of the filled progress bar
+- ``Minimum``: The minimum value; Progress bar is empty, when ``Value`` smaller equals ``Minimum``
+- ``Maximum``: The maximum value; Progress bar is full, when ``Value`` greater equals ``Maximum``
+- ``Value``: The current progress value
+
+# Splitter
+
+A simple splitter line to set between components for visual categorization.
+
+![splitter_horizontal](https://github.com/user-attachments/assets/408d5e16-9ecd-45d1-9d59-05ff015ea342)
+![splitter_vertical](https://github.com/user-attachments/assets/d67229a9-5e4c-4024-96a0-28a78abab3fe)
+
+## Properties
+
+- ``Alignment``: The alignment of the splitter; Vertical or horizontal
+- ``Length``: The length of the splitter in the alignment direction
