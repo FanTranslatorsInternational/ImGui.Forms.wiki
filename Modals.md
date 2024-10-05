@@ -132,6 +132,9 @@ await InputBox.ShowAsync("Input", "Input your text:", "Preset", "No value");
 
 A modal to select a file on the host's filesystem to open.
 
+The native Windows OpenFileDialog can be accessed with ``WindowsOpenFileDialog``.<br>
+If the host does not run Windows, it falls back to ``OpenFileDialog``.
+
 ![openfiledialog](https://github.com/user-attachments/assets/3ebd4360-837e-40a2-b896-57b36b4adb6b)
 
 ## Usage
@@ -183,6 +186,9 @@ var filter = new FileFilter("Image Files", "png", "jpg", "bin.image");
 # SaveFileDialog
 
 A modal to select a file on the host's filesystem to save.
+
+The native Windows SaveFileDialog can be accessed with ``WindowsSaveFileDialog``.<br>
+If the host does not run Windows, it falls back to ``SaveFileDialog``.
 
 ![savefiledialog](https://github.com/user-attachments/assets/dd2a70b0-27e7-4eae-b3bf-8f9eb4bd8438)
 
