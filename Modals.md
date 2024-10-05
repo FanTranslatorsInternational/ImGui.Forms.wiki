@@ -81,3 +81,11 @@ var messagebox = new MessageBox("Custom", "A messagebox appeared.",
     MessageBoxType.Warning, MessageBoxButton.No | MessageBoxButton.Cancel);
 await messagebox.ShowAsync();
 ```
+
+## Localizations
+
+The button captions are localizable with localization IDs:
+- ``MessageBox.Button.Ok``: The localization ID for the ``Ok`` button; Falls back to english localization "Ok"
+- ``MessageBox.Button.Yes``: The localization ID for the ``Yes`` button; Falls back to english localization "Yes"
+- ``MessageBox.Button.No``: The localization ID for the ``No`` button; Falls back to english localization "No"
+- ``MessageBox.Button.Cancel``: The localization ID for the ``Cancel`` button; Falls back to english localization "Cancel"
