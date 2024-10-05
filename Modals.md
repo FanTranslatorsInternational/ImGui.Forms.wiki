@@ -221,3 +221,29 @@ var selectedPath = sfd.SelectedPath;
 - ``ImGui.FileDialog.SelectedFile``: The localization ID for selected file label; Falls back to english localization "File Name:"
 - ``ImGui.FileDialog.ReplaceFile.Caption``: The localization ID for the replace file caption; Falls back to english localization "File exists"
 - ``ImGui.FileDialog.ReplaceFile.Text``: The localization ID for the replace file text; Falls back to english localization "Do you want to overwrite file {0}?"
+
+# SelectFolderDialog
+
+A modal to select a folder on the host's filesystem.
+
+![selectfolderdialog](https://github.com/user-attachments/assets/1aa67d3c-ba5f-4717-8ff3-8b2a5ab5c391)
+
+## Usage
+
+To retrieve a folder selected by the user:
+```
+var sfd = new SelectFolderDialog();
+
+var result = await sfd.ShowAsync();
+if (result != DialogResult.Ok)
+    return;
+
+var selectedDirectory = sfd.Directory;
+```
+
+## Localizations
+
+- ``ImGui.Button.Ok``: The localization ID for the ``Ok`` button; Falls back to english localization "Ok"
+- ``ImGui.Button.Cancel``: The localization ID for the ``Cancel`` button; Falls back to english localization "Cancel"
+- ``ImGui.FileDialog.CreateFolder.Caption``: The localization ID for create folder button and inputbox caption; Falls back to english localization "Create folder"
+- ``ImGui.FileDialog.CreateFolder.Text``: The localization ID for create folder inputbox text; Falls back to english localization "New folder name:"
