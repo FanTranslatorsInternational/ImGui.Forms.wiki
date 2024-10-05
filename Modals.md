@@ -38,7 +38,7 @@ class CustomModal : Modal
 
 ## Methods
 
-- ``ShowAsync``: Opens and renders the dialog asynchronously and returns the ``Result`` when it was closed
+- ``ShowAsync``: Opens and renders the dialog asynchronously and returns the ``Result`` when it was closed; Can set ``BlockFormClosing`` directly
 - ``Close``: Closes the dialog programmatically; Optionally sets a different ``Result``
 - ``ShowInternal``: Virtual; Protected; Is called directly after the dialog was opened
 - ``CloseInternal``: Virtual; Protected; Is called directly after the dialog was closed
