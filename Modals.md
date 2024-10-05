@@ -77,6 +77,7 @@ await MessageBox.ShowYesNoCancelAsync("Question", "Do you want to continue?");
 
 Show a custom messagebox:
 ```
-var messagebox = new MessageBox("Custom", "A messagebox appeared.", MessageBoxType.Warning, MessageBoxButton.No | MessageBoxButton.Cancel);
+var messagebox = new MessageBox("Custom", "A messagebox appeared.",
+    MessageBoxType.Warning, MessageBoxButton.No | MessageBoxButton.Cancel);
 await messagebox.ShowAsync();
 ```
