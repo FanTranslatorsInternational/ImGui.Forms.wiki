@@ -353,6 +353,91 @@ A textbox with a single line.
 - ``TextChanged``: For when the text was changed
 - ``FocusLost``: For when the textbox lost focus, eg on pressing enter
 
+# TreeView
+
+A list of nested nodes in a tree structure.
+
+![treeview](https://github.com/user-attachments/assets/35c5dad2-aafc-48ef-a290-bb74a138a43d)
+
+## Usage
+
+Create a tree view:
+```
+var treeview = new TreeView<int>
+{
+    Nodes =
+    {
+        new TreeNode<int>
+        {
+            Text = "Parent",
+            Nodes =
+            {
+                new TreeNode<int>
+                {
+                    Text = "Nested"
+                }
+            }
+        }
+    }
+};
+```
+
+## Properties
+
+- ``Size``: The size of the tree view
+- ``Nodes``: The list of nodes in the root layer of the tree view
+- ``SelectedNode``: The currently selected node in the tree view; Invokes the ``SelectedNodeChanged`` event
+- ``ContextMenu``: A [ContextMenu](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Menus#contextmenu), when a node is right-clicked
+
+## Events
+
+- ``SelectedNodeChanged``: For when the selected node changed
+- ``NodeExpanded``: For when a node was expanded
+- ``NodeCollapsed``: For when a node was collapsed
+
+## TreeNode
+
+A single tree node in a tree view.<br>
+Contains a data entry of type ``T`` when using ``TreeNode<T>``.
+
+### Usage
+
+Create a nested tree node:
+```
+var treenode = new TreeNode<int>
+{
+    Text = "Parent",
+    Data = 1,
+    Nodes =
+    {
+        new TreeNode<int>
+        {
+            Text = "Nested",
+            Data = 2,
+        }
+    }
+}
+```
+
+### Properties
+
+TreeNode:
+- ``Text``: The localizable text on the node
+- ``TextColor``: The [ThemedColor](https://github.com/FanTranslatorsInternational/ImGui.Forms/wiki/Styling#themedcolor) of the localizable text
+- ``Font``: The font for the localizable text
+- ``IsExpanded``: If the node is expanded or collapsed; Invokes the ``NodeExpanded`` and ``NodeCollapsed`` event respectively
+
+TreeNode<T> (contains the above):
+- ``IsRoot``: If the node is in the root of the tree view
+- ``Nodes``: The child nodes under this tree node
+- ``Parent``: The parent node of this tree node or ``null``, if ``IsRoot`` is ``true``
+- ``Data``: The data of type ``T`` for this tree node
+
+### Methods
+
+- ``EnumerateNodes``: Enumerate the direct child nodes of this tree node
+- ``Remove``: Removes this tree node from the tree view
+
 # ZoomablePictureBox
 
 Shows a themed image and allows scaling and translation.
