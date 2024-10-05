@@ -82,5 +82,5 @@ var applciation = new Application(localizer);
 - ``GetLocales``: Returns a list of all loaded locales
 - ``GetLanguageName``: Returns the natural name of a language by locale
 - ``ChangeLocale``: Changes the current language by locale
-- ``CanLocalize``: Checks if a given localization ID is supported by the current or default locale; Is used in standard modals to fallback to english localizations instead of ``undefined``
-- ``Localize``: Returns the localized string by current locale and localization ID
+- ``CanLocalize``: If a given localization ID is supported by the current or default locale; Is used in standard modals to fallback to english localizations instead of ``undefined``
+- ``Localize``: Returns the localized string by current or default locale and localization ID
