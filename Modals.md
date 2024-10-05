@@ -106,3 +106,16 @@ await ComboInputBox.ShowAsync("Choice", "Choose an item from the list below.",
 
 # InputBox
 
+A simple modal with a textbox.
+
+![inputbox_preset](https://github.com/user-attachments/assets/4d170444-cd39-4229-b3b5-dca9c34d01e3)
+![inputbox_empty](https://github.com/user-attachments/assets/2386b92a-7961-47df-a99e-3573efdfe860)
+
+## Usage
+
+To show an inputbox:
+```
+await InputBox.ShowAsync("Input", "Input your text:", "Preset", "No value");
+```
+
+# OpenFileDialog
