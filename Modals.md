@@ -43,3 +43,40 @@ class CustomModal : Modal
 - ``ShowInternal``: Virtual; Protected; Is called directly after the dialog was opened
 - ``CloseInternal``: Virtual; Protected; Is called directly after the dialog was closed
 - ``ShouldCancelClose``: Virtual; Protected; Is called directly before the dialog closes; Can cancel the operation
+
+# MessageBox
+
+A messagebox with a caption, text, type, and selectable buttons.
+
+![messagebox_error](https://github.com/user-attachments/assets/dc264988-d9ed-4f82-becb-f9705d344349)
+![messagebox_info](https://github.com/user-attachments/assets/3def1a6c-2c8c-4fe3-bbc0-56ac16b05b41)
+![messagebox_yesno](https://github.com/user-attachments/assets/e362db88-c1e5-4f78-87dc-138a1e55e10b)
+![messagebox_yesnocancel](https://github.com/user-attachments/assets/d5c8dbb0-af24-4703-b524-9f6011728a2c)
+
+## Usage
+
+Show an error messagebox:
+```
+await MessageBox.ShowErrorAsync("Error", "An error occurred.");
+```
+
+Show an information messagebox:
+```
+await MessageBox.ShowInformationAsync("Info", "This is an information.");
+```
+
+Show a messagebox with Yes and No buttons:
+```
+await MessageBox.ShowYesNoAsync("Question", "Do you want to continue?");
+```
+
+Show a messagebox with Yes, No, and Cancel buttons:
+```
+await MessageBox.ShowYesNoCancelAsync("Question", "Do you want to continue?");
+```
+
+Show a custom messagebox:
+```
+var messagebox = new MessageBox("Custom", "A messagebox appeared.", MessageBoxType.Warning, MessageBoxButton.No | MessageBoxButton.Cancel);
+await messagebox.ShowAsync();
+```
