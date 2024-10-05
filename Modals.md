@@ -129,3 +129,53 @@ await InputBox.ShowAsync("Input", "Input your text:", "Preset", "No value");
 - ``ImGui.Button.Cancel``: The localization ID for the ``Cancel`` button; Falls back to english localization "Cancel"
 
 # OpenFileDialog
+
+A modal to select a file on the host's filesystem.
+
+![openfiledialog](https://github.com/user-attachments/assets/3ebd4360-837e-40a2-b896-57b36b4adb6b)
+
+## Usage
+
+To retrieve a file selected by the user:
+```
+var ofd = new OpenFileDialog();
+
+var result = await ofd.ShowAsync();
+if (result != DialogResult.Ok)
+    return;
+
+var selectedPath = ofd.SelectedPath;
+```
+
+## Properties
+
+- ``InitialDirectory``: The initial directory, from which the user starts navigating
+- ``InitialFileName``: The pre-selected file in ``InitialDirectory`` to allow for selection shortcuts
+- ``FileFilters``: A list of file filters to filter the file view by extensions; See "FileFilter" for more information
+- ``SelectedPath``: The path selected by the user, after they successfully closed the modal
+
+## Localizations
+
+- ``ImGui.Button.Ok``: The localization ID for the ``Ok`` button; Falls back to english localization "Ok"
+- ``ImGui.Button.Cancel``: The localization ID for the ``Cancel`` button; Falls back to english localization "Cancel"
+- ``ImGui.FileDialog.Search``: The localization ID for the search bar placeholder; Falls back to english localization "Search..."
+- ``ImGui.FileDialog.Name``: The localization ID for file name table header; Falls back to english localization "Name"
+- ``ImGui.FileDialog.Type``: The localization ID for file type table header; Falls back to english localization "Type"
+- ``ImGui.FileDialog.DateModified``: The localization ID for modified date table header; Falls back to english localization "Date Modified"
+- ``ImGui.FileDialog.SelectedFile``: The localization ID for selected file label; Falls back to english localization "File Name:"
+
+## FileFilter
+
+A single file filter use in file dialogs.
+
+### Usage
+
+To create single file filter:
+```
+var filter = new FileFilter("Image Files", "png", "jpg", "bin.image");
+```
+
+### Properties
+
+- ``Name``: The localizable name of the filter
+- ``Extensions``: A list of extensions for this filter
