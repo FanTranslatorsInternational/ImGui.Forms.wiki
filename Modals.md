@@ -89,3 +89,20 @@ The button captions are localizable with localization IDs:
 - ``MessageBox.Button.Yes``: The localization ID for the ``Yes`` button; Falls back to english localization "Yes"
 - ``MessageBox.Button.No``: The localization ID for the ``No`` button; Falls back to english localization "No"
 - ``MessageBox.Button.Cancel``: The localization ID for the ``Cancel`` button; Falls back to english localization "Cancel"
+
+# ComboInputBox
+
+A simple modal with a combobox to select an item.
+
+![comboboxinput](https://github.com/user-attachments/assets/dfb507bc-41ca-4a4f-8b3e-447e82537e95)
+
+## Usage
+
+To show a combobox input:
+```
+await ComboInputBox.ShowAsync("Choice", "Choose an item from the list below.",
+    new LocalizedString[] { "Item1", "Item2" }, "Item1");
+```
+
+# InputBox
+
