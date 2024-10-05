@@ -97,6 +97,7 @@ A button with an arrow symbol on it.
 
 - ``KeyAction``: The ``KeyCommand`` to invoke the ``Clicked`` event
 - ``Direction``: The direction of the arrow or none
+- ``Padding``: The padding between the component border and the arrow icon
 
 ## Events
 
