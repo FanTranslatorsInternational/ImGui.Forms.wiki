@@ -109,3 +109,12 @@ A menu bar item representing a splitter.
 ![menubarsplitter_horizontal](https://github.com/user-attachments/assets/25d704b2-33a3-41d8-b618-c4345a03d283)
 
 # ContextMenu
+
+A context menu on some components.<br>
+Opens on right-click.
+
+![contextmenu](https://github.com/user-attachments/assets/c2cc0214-8c6c-497f-9fd1-2ce8aeb3d9b2)
+
+## Properties
+
+- ``Items``: A list of ``MenuBarItem``
