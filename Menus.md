@@ -24,4 +24,6 @@ A single item in a menu bar, context menu, or menu bar menu.
 
 A menu bar at the top of the application.
 
+# MenuBarMenu
+
 # ContextMenu
