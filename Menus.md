@@ -42,6 +42,9 @@ A menu bar at the top of the application.
 
 A menu bar item representing a button.
 
+![menubarbutton_hover](https://github.com/user-attachments/assets/0e44def9-5544-4a9f-8459-cbfd17992468)
+![menubarbutton](https://github.com/user-attachments/assets/1badfa64-0a3c-46c0-a11e-bdcc787bcbdf)
+
 ## Properties
 
 - ``Text``: The localizable text on the button
@@ -55,6 +58,9 @@ A menu bar item representing a button.
 # MenuBarCheckBox
 
 A menu bar item representing a checkbox with right-side text.
+
+![menubarcheckbox_sub](https://github.com/user-attachments/assets/3269c310-4e30-4901-bb59-0ebac9ac8ece)
+![menubarcheckbox](https://github.com/user-attachments/assets/33b62318-aa81-44ae-b39a-4aa7a223441d)
 
 ## Properties
 
@@ -70,6 +76,8 @@ A menu bar item representing a checkbox with right-side text.
 
 A menu bar item representing a sub menu bar.
 
+![menubarmenu](https://github.com/user-attachments/assets/af368124-efd4-4d52-8e75-47e25031929c)
+
 ## Properties
 
 - ``Text``: The localizable text on the sub menu bar
@@ -80,6 +88,8 @@ A menu bar item representing a sub menu bar.
 # MenuBarRadio
 
 A menu bar item representing a radio button menu.
+
+![menubarradio](https://github.com/user-attachments/assets/7f1fe6c2-1c06-4a6a-9378-fd8d7ffb3bb3)
 
 ## Properties
 
@@ -94,5 +104,8 @@ A menu bar item representing a radio button menu.
 # MenuBarSplitter
 
 A menu bar item representing a splitter.
+
+![menubarsplitter_vertical](https://github.com/user-attachments/assets/3f6c0040-4cfb-4630-a425-d59cee5e572c)
+![menubarsplitter_horizontal](https://github.com/user-attachments/assets/25d704b2-33a3-41d8-b618-c4345a03d283)
 
 # ContextMenu
