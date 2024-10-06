@@ -2,6 +2,9 @@
 
 A scrollable list of components, which can optionally be selected.
 
+![list_vertical](https://github.com/user-attachments/assets/5b9cd77d-7c1f-4573-8480-dd3907f3b3fd)
+![list_horizontal](https://github.com/user-attachments/assets/67dd04c7-ac30-44fa-aba8-2a9566708935)
+
 ## Properties
 
 - ``Items``: The items to render
