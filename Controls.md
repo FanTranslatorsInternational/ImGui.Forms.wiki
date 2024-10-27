@@ -353,6 +353,31 @@ A textbox with a single line.
 - ``TextChanged``: For when the text was changed
 - ``FocusLost``: For when the textbox lost focus, eg on pressing enter
 
+# TextEditor
+
+A full-fledged text editor with an Undo history and syntax highlighting.<br>
+Can be compared to Notepad++. Credits to BalazsJako for the original version in C++.
+
+![test](https://github.com/user-attachments/assets/5c8548bd-b265-4283-92ae-f88d6c2ff5b9)
+
+## Properties
+
+- ``TabSize``: The amount of spaces are used per tabulator
+- ``LineSpacing``: The space between two lines
+- ``LeftMargin``: The space from the left border to the text
+- ``IsReadOnly``: If the text can be modified
+- ``IsOverwrite``: If the text at the cursor is overwritten when typing
+- ``IsColorizerEnabled``: If the syntax highlighting is active
+- ``IsShowingLineNumbers``: If line numbers should be displayed
+- ``IsShowingWhitespaces``: If the whitespace characters should be made visible
+- ``IsHandleMouseInputsEnabled``: If the editor should react to mouse inputs
+- ``IsHandleKeyboardInputsEnabled``: If the editor should react to keyboard inputs
+
+## Events
+
+- ``TextChanged``: For when the text was changed; Provides the changed text as event argument
+- ``CursorPositionChanged``: For when the cursor changed position by any action; Provides the new cursor position as event argument
+
 # TreeView
 
 A list of nested nodes in a tree structure.
