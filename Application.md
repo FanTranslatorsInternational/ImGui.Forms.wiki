@@ -44,6 +44,7 @@ class MainForm : Form
 
 ## Properties
 
+- ``Id``: The unique id of this form
 - ``Title``: The application title, normally shown at the top of the application window
 - ``Size``: The absolute size of the form and the application window
 - ``Width``: The absolute width of the form and the application window; Equivalent to ``Size.X``
