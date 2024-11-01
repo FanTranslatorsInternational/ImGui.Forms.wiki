@@ -48,8 +48,6 @@ class Button : Component
 - ``IsHoveredCore``: Protected; If the mouse hovers the component
 - ``IsActiveCore``: Protected; If the component is considered active by Dear ImGui
 - ``IsTabInactiveCore``: Protected; If the component is on an unselected ``TabPage`` in ``TabControl``
-- ``IsKeyDown``: Protected; If a given key is pressed
-- ``IsKeyUp``: Protected; If a given key is released
 - ``ApplyStyles``: Protected; Virtual; Pushes Dear ImGui styles, colors, and fonts for the component; Is called directly before ``UpdateInternal``
 - ``RemoveStyles``: Protected; Virtual; Pops Dear ImGui styles, colors, and fonts for the component; Is called directly after ``UpdateInternal``
 - ``SetTabInactiveCore``: Protected; Virtual; Should invoke ``SetTabInactive`` on child components, if they exist, to propagate ``TabPage`` inactivity
