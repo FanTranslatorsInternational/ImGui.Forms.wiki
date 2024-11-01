@@ -31,8 +31,6 @@ Has to be derived from, to create an item with content.
 - ``UpdateEventsInternal``: Protected; Abstract; Executes key command events on every frame
 - ``ApplyStyles``: Protected; Virtual; Pushes Dear ImGui styles, colors, and fonts for the menu bar item; Is called directly before ``UpdateInternal``
 - ``RemoveStyles``: Protected; Virtual; Pops Dear ImGui styles, colors, and fonts for the menu bar item; Is called directly after ``UpdateInternal``
-- ``IsKeyDown``: Protected; If a given key is pressed
-- ``IsKeyUp``: Protected; If a given key is released
 
 # MainMenuBar
 
