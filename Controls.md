@@ -81,6 +81,41 @@ Create an absolute size value:
 SizeValue.Absolute(200);
 ```
 
+# KeyCommand
+
+A KeyCommand is any combination of a single key and multiple modifiers (like Ctrl, Alt, etc).
+Some components allow setting a KeyCommand to invoke their main event.
+
+## Usage
+
+Creating a KeyCommand for pressing Ctrl+S:
+```
+var command = new KeyCommand(ModifierKeys.Control, Key.S);
+```
+
+Creating a KeyCommand for pressing Enter:
+```
+var command = new KeyCommand(Key.Enter);
+```
+
+Checking if a KeyCommand should be invoked (normally done in ``UpdateInternal`` of a component):
+```
+if (command.IsPressed())
+    ;
+```
+
+## Properties
+
+- ``IsEmpty``: If the command has any key information set
+- ``HasModifier``: If the command has any modifier set (like Ctrl, Alt, etc)
+- ``HasKey``: If the command has any other key set (not including modifiers)
+
+## Methods
+
+- ``IsPressed``: If the command was pressed, as per ``ImGui.IsKeyPressed`` or ``ImGui.IsKeyChordPressed``
+- ``IsDown``: If the command keys are down, as per '``ImGui.IsKeyDown``
+- ``IsReleased``: If the command keys were released, as per ``ImGui.IsKeyReleased``
+
 # ArrowButton
 
 A button with an arrow symbol on it.
