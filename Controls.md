@@ -113,7 +113,7 @@ if (command.IsPressed())
 ## Methods
 
 - ``IsPressed``: If the command was pressed, as per ``ImGui.IsKeyPressed`` or ``ImGui.IsKeyChordPressed``
-- ``IsDown``: If the command keys are down, as per '``ImGui.IsKeyDown``
+- ``IsDown``: If the command keys are down, as per ``ImGui.IsKeyDown``
 - ``IsReleased``: If the command keys were released, as per ``ImGui.IsKeyReleased``
 
 # ArrowButton
