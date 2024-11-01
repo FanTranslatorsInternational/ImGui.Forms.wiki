@@ -83,7 +83,7 @@ SizeValue.Absolute(200);
 
 # KeyCommand
 
-A KeyCommand is any combination of a single key and multiple modifiers (like Ctrl, Alt, etc).
+A KeyCommand is any combination of a single key and multiple modifiers (like Ctrl, Alt, etc).<br>
 Some components allow setting a KeyCommand to invoke their main event.
 
 ## Usage
